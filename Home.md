@@ -12,5 +12,4 @@ Welcome to the ZodArt wiki!
 * Push the signed release tag: `git push origin v0.3.0`
 * Deploy to **pub.dev** using `rps deploy pub`
 * Create a PR from `main` to `develop` named `v<version> to develop` e.g. `v0.3.0 to develop` and merge
-
-DONE
+* Check the deployed package at [pub.dev](https://pub.dev/packages/zodart)
