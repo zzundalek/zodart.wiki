@@ -1,0 +1,16 @@
+Welcome to the ZodArt wiki!
+
+# Release steps
+
+* Create a branch named release/v<version> e.g. `release/v0.3.0`.
+* Update `CHANGELOG.md`
+* Update version in `pubspec.yaml`
+* Update MILESTONE BADGE at `README.md` https://img.shields.io/github/milestones/progress-percent/zzundalek/zodart/2?logo=rocket
+* Test pub.dev deploy dry run
+* Create PR named release/v<version> e.g. `release/v0.3.0` and merge to `main` branch
+* Pull main and create a signed tag e.g. `git tag -s v0.3.0 -m "Release version 0.3.0“`
+* Push the signed release tag: `git push origin v0.3.0`
+* Deploy to **pub.dev** using `rps deploy pub`
+* Create a PR from `main` to `develop` named 'v<version> to develop' e.g. `v0.3.0 to develop` and merge
+
+DONE
