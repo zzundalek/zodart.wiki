@@ -14,3 +14,4 @@ Welcome to the ZodArt wiki!
 * Create a PR from **the release branch** to `develop` named `v<version> to develop` e.g. `v0.3.0 to develop` and merge
 * Check the deployed package at [pub.dev](https://pub.dev/packages/zodart)
 * Delete the release branch
+* Close the milestone on GitHub and pull all changes
